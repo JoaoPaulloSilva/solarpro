@@ -1,5 +1,7 @@
 # ☀️ SolarPro — Dimensionamento Solar Off-Grid
 
+[![CI](https://github.com/JoaoPaulloSilva/solarpro/actions/workflows/ci.yml/badge.svg)](https://github.com/JoaoPaulloSilva/solarpro/actions/workflows/ci.yml)
+
 Aplicação web full stack que responde a pergunta de quem monta sistema solar
 off-grid: **quantas baterias e quantos painéis eu preciso para manter minha
 casa ligada sem energia da rua?**
